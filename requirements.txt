@@ -1,0 +1,4 @@
+# airflow_etl/requirements.txt
+pandas
+requests
+pandas-gbq

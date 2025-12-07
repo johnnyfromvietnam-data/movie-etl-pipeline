@@ -1,0 +1,18 @@
+# --- BẢO MẬT (TUYỆT ĐỐI KHÔNG XÓA) ---
+.env
+config/*.json
+config/*.p12
+*.json
+
+# --- DỮ LIỆU & LOGS (Không đẩy lên vì nặng) ---
+data/*.csv
+logs/
+plugins/
+
+# --- PYTHON & HỆ THỐNG ---
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+venv/
